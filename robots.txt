@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://enjiuken3.github.io/wangyexinban/sitemap.xml
